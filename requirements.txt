@@ -1,0 +1,17 @@
+# PDF Processing
+PyMuPDF==1.23.8
+fitz==0.0.1.dev2
+
+# Translation
+googletrans==4.0.0rc1
+deep-translator==1.11.4
+
+# Image Processing (for fallback)
+Pillow==10.1.0
+
+# Utilities
+tqdm==4.66.1
+colorama==0.4.6
+
+# Logging
+python-dateutil==2.8.2

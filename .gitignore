@@ -1,0 +1,87 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.pyd
+*.so
+*.dll
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+egss/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Logs / caches / coverage
+*.log
+.cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Environments
+.env
+.venv
+env/
+ENV/
+venv/
+venv.bak/
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Project-specific ----
+# Keep source only; ignore generated artifacts and working data
+/temp/
+/output/
+/logs/
+
+# Input PDFs can be large/binary; keep folder but ignore PDFs inside
+/input/**/*.pdf
+/input/**/*.PDF
+
+# Temporary JSON artifacts
+/temp/*.json
+
+# Pillow/PyMuPDF raster previews (if any)
+/temp/*.png
+/temp/*.jpg
+
+# Virtual environment at repo root
+/venv/
